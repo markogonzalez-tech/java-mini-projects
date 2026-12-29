@@ -1,123 +1,33 @@
 # Java Mini Projects
 
-This repository contains a collection of small Java console applications designed to practice core programming concepts and improve problem-solving skills.
-
----
+Small Java console apps I built to practice the fundamentals. They go from a basic calculator to a login system that registers users and saves them to a file.
 
 ## Projects
 
-### Calculator
-Basic calculator that performs simple arithmetic operations.
+| Folder | What it does | What it practices |
+|--------|--------------|-------------------|
+| `calculator` | Adds, subtracts, multiplies and divides two numbers | Input, conditionals |
+| `calculator-menu` | Calculator with a menu that runs until you exit | Loops, `switch` |
+| `guess-number-game` | Guess a number between 1 and 100 with hints | Loops, `Random` |
+| `number-guess-with-attempts` | The same game written with a `do-while` loop | `do-while`, counters |
+| `password-checker` | Checks that a password has at least 8 characters | Strings |
+| `login-system-basic` | Login with one fixed user (messages in Spanish) | String comparison |
+| `login-system-attempts` | Login that locks after 3 failed attempts | Control flow |
+| `login-system-file` | Login that reads the users from a file | Reading files |
+| `login-register-system` | Register and log in, with users saved to a file | Methods, reading and writing files |
 
----
+## Run a project
 
-### Calculator Menu
-Interactive console calculator with a menu system.
+You need Java 11 or later. From the root of the repository:
 
-**Features:**
-- Menu-based system
-- Addition, subtraction, multiplication, division
-- Loop execution until exit
-- Division by zero validation
+```
+java login-register-system/AuthSystem.java
+```
 
-**Concepts used:**
-- Switch statements
-- Loops
-- Basic error handling
-- Console interaction
+Change the path to run any other project.
 
----
+`login-system-file` reads its users from `data/users.txt`, with one `username,password` per line. The easiest way to create that file is to register a user with `login-register-system` first.
 
-### Guess Number Game
-A simple console game where the user tries to guess a random number between 1 and 100.
+## Known limits
 
-**Concepts used:**
-- Scanner
-- Random class
-
----
-
-### Number Guess with Attempts
-Improved version of the guessing game that includes an attempt counter.
-
-**Concepts used:**
-- Loops
-- Conditional statements
-- Counters
-
----
-
-### Password Checker
-Basic password validation system.
-
-**Concepts used:**
-- String validation
-- Conditional logic
-
----
-
-### Login System Basic
-Simple authentication system with predefined credentials.
-
-**Concepts used:**
-- Scanner
-- Conditional statements
-- String comparison
-
----
-
-### Login System with Attempts
-Authentication system with limited login attempts.
-
-**Features:**
-- Maximum of 3 login attempts
-- Remaining attempts feedback
-- Account lock after failures
-
-**Concepts used:**
-- Loops
-- Conditional logic
-- Control flow
-
----
-
-### Login System with File Storage
-Authentication system using external file storage.
-
-**Features:**
-- Reads credentials from file
-- Separates data from code
-- Simulates real-world login system
-
-**Concepts used:**
-- File handling (File, Scanner)
-- Data parsing
-- Console input
-
----
-
-### Login and Register System
-Authentication system with user registration and persistent storage.
-
-**Features:**
-- User registration
-- Login validation
-- File-based data storage
-- Menu-driven interface
-
-**Concepts used:**
-- File reading and writing
-- Methods and program structure
-- Data persistence
-
----
-
-## Technologies
-
-- Java
-
----
-
-## Purpose
-
-The purpose of this repository is to strengthen fundamental Java skills, understand core programming concepts, and progressively build more realistic applications.
+These are learning projects. The login systems store passwords as plain text, which a real application must never do. The next step is to save a salted hash instead.

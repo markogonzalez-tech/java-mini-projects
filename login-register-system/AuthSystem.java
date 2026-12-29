@@ -77,6 +77,9 @@ public class AuthSystem {
         System.out.print("New password: ");
         String newPassword = scanner.nextLine();
 
+        // Create the data folder the first time
+        new File("data").mkdirs();
+
         try {
             FileWriter writer = new FileWriter("data/users.txt", true);
             writer.write(newUser + "," + newPassword + "\n");
